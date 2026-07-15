@@ -1,0 +1,7 @@
+{"type":"session","id":"omp-fixture","cwd":"C:\\work\\demo","timestamp":"2026-07-14T14:00:00Z","v":3}
+{"type":"message","id":"m1","timestamp":"2026-07-14T14:00:01Z","message":{"role":"user","content":[{"type":"text","text":"Repair the build."}]}}
+{"type":"message","id":"m2","timestamp":"2026-07-14T14:00:02Z","message":{"role":"assistant","content":[{"type":"toolCall","id":"t1","name":"bash","arguments":{"command":"npm run build","cwd":"C:\\work\\demo"}}]}}
+{"type":"message","id":"m3","timestamp":"2026-07-14T14:00:03Z","message":{"role":"toolResult","isError":true,"content":[{"type":"text","text":"Build failed: missing import"}]}}
+{"type":"message","id":"m4","timestamp":"2026-07-14T14:00:04Z","message":{"role":"assistant","content":[{"type":"toolCall","id":"t2","name":"edit","arguments":{"path":"C:\\work\\demo\\src\\index.js","input":"add import"}}]}}
+{"type":"message","id":"m5","timestamp":"2026-07-14T14:00:05Z","message":{"role":"assistant","content":[{"type":"text","text":"The import is fixed and the build now passes."}],"usage":{"input":50,"output":10}}}
+

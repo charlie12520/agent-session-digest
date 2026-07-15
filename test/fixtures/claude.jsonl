@@ -1,0 +1,5 @@
+{"type":"user","sessionId":"claude-fixture","cwd":"C:\\work\\demo","timestamp":"2026-07-14T13:00:00Z","message":{"role":"user","content":"Add a README."}}
+{"type":"assistant","sessionId":"claude-fixture","cwd":"C:\\work\\demo","timestamp":"2026-07-14T13:00:01Z","message":{"role":"assistant","content":[{"type":"tool_use","id":"t1","name":"Write","input":{"file_path":"C:\\work\\demo\\README.md","content":"hello"}}],"usage":{"input_tokens":100,"output_tokens":20}}}
+{"type":"user","sessionId":"claude-fixture","cwd":"C:\\work\\demo","timestamp":"2026-07-14T13:00:02Z","message":{"role":"user","content":[{"type":"tool_result","tool_use_id":"t1","content":"written","is_error":false}]}}
+{"type":"assistant","sessionId":"claude-fixture","cwd":"C:\\work\\demo","timestamp":"2026-07-14T13:00:03Z","message":{"role":"assistant","content":[{"type":"text","text":"README added."}]}}
+

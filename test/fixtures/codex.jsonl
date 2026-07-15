@@ -1,0 +1,6 @@
+{"timestamp":"2026-07-14T12:00:00Z","type":"session_meta","payload":{"id":"codex-fixture","cwd":"C:\\work\\demo"}}
+{"timestamp":"2026-07-14T12:00:00.500Z","type":"event_msg","payload":{"type":"user_message","message":"# AGENTS.md instructions for C:\\work\\demo\n\n<INSTRUCTIONS>Use PowerShell.</INSTRUCTIONS>"}}
+{"timestamp":"2026-07-14T12:00:01Z","type":"event_msg","payload":{"type":"user_message","message":"Fix the broken greeting and run tests."}}
+{"timestamp":"2026-07-14T12:00:02Z","type":"response_item","payload":{"type":"custom_tool_call","name":"exec","call_id":"c1","input":"const a = await tools.shell_command({command:\"npm test\"}); const b = await tools.apply_patch(\"*** Begin Patch\\n*** Update File: C:\\\\work\\\\demo\\\\src\\\\greeting.js\\n*** End Patch\");"}}
+{"timestamp":"2026-07-14T12:00:03Z","type":"response_item","payload":{"type":"custom_tool_call_output","call_id":"c1","output":"Exit code: 0\nAll tests passed"}}
+{"timestamp":"2026-07-14T12:00:04Z","type":"event_msg","payload":{"type":"agent_message","message":"Fixed the greeting and all tests pass."}}

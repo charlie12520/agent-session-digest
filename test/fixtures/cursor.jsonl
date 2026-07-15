@@ -1,0 +1,3 @@
+{"role":"user","sessionId":"cursor-fixture","timestamp":"2026-07-14T15:00:00Z","content":"Explain the parser."}
+{"role":"assistant","sessionId":"cursor-fixture","timestamp":"2026-07-14T15:00:01Z","content":"The parser streams JSONL records."}
+

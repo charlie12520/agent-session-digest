@@ -1,0 +1,44 @@
+{
+  "name": "agent-session-digest",
+  "version": "0.1.0",
+  "description": "Summarize what coding agents actually did across Codex, Claude Code, Cursor, and Oh My Pi sessions.",
+  "type": "module",
+  "bin": {
+    "agent-session-digest": "./bin/agent-session-digest.js",
+    "asd": "./bin/agent-session-digest.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "check": "node --check bin/agent-session-digest.js && node --check src/cli.js && node --check src/discovery.js && node --check src/parser.js && node --check src/digest.js && node --check src/render.js",
+    "test": "node --test",
+    "start": "node ./bin/agent-session-digest.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "codex",
+    "claude-code",
+    "cursor",
+    "oh-my-pi",
+    "agent",
+    "session",
+    "summary"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/charlie12520/agent-session-digest.git"
+  },
+  "bugs": {
+    "url": "https://github.com/charlie12520/agent-session-digest/issues"
+  },
+  "homepage": "https://github.com/charlie12520/agent-session-digest#readme"
+}
+
